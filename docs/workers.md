@@ -27,7 +27,8 @@ None.
 
 ## Local traps
 
-None.
+- Issues, PRs and comments here are public, and no hook scans them. Never cite
+  a private repository or its issues in them; describe the work instead.
 
 ## Triage notes
 

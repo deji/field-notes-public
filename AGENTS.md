@@ -44,7 +44,6 @@ never sourced by any script.
 
 ```bash
 ./scripts/test-workflow.sh   # offline workflow suite (stub gh, no network)
-./scripts/test-workflow.sh               # the repository's own verification command
 ```
 
 ## Coordinators and workers
